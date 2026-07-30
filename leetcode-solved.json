@@ -69,6 +69,13 @@
       "difficulty": "Medium",
       "language": "python",
       "date": "2026-07-22"
+    },
+    "middle-of-the-linked-list": {
+      "id": "876",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "language": "python",
+      "date": "2026-07-30"
     }
   }
 }
