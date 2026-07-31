@@ -76,6 +76,13 @@
       "difficulty": "Easy",
       "language": "python",
       "date": "2026-07-30"
+    },
+    "reorder-list": {
+      "id": "143",
+      "title": "Reorder List",
+      "difficulty": "Medium",
+      "language": "python",
+      "date": "2026-07-31"
     }
   }
 }
