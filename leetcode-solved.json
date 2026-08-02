@@ -83,6 +83,13 @@
       "difficulty": "Medium",
       "language": "python",
       "date": "2026-07-31"
+    },
+    "reverse-nodes-in-k-group": {
+      "id": "25",
+      "title": "Reverse Nodes in k-Group",
+      "difficulty": "Hard",
+      "language": "python",
+      "date": "2026-08-02"
     }
   }
 }
