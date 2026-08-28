@@ -90,6 +90,13 @@
       "difficulty": "Hard",
       "language": "python",
       "date": "2026-08-02"
+    },
+    "maximum-average-subarray-i": {
+      "id": "643",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "language": "python",
+      "date": "2026-08-28"
     }
   }
 }
