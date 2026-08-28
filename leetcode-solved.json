@@ -97,6 +97,13 @@
       "difficulty": "Easy",
       "language": "python",
       "date": "2026-08-28"
+    },
+    "minimum-size-subarray-sum": {
+      "id": "209",
+      "title": "Minimum Size Subarray Sum",
+      "difficulty": "Medium",
+      "language": "python",
+      "date": "2026-08-28"
     }
   }
 }
