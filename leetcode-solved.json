@@ -118,6 +118,13 @@
       "difficulty": "Easy",
       "language": "python",
       "date": "2026-08-31"
+    },
+    "subarray-sum-equals-k": {
+      "id": "560",
+      "title": "Subarray Sum Equals K",
+      "difficulty": "Medium",
+      "language": "python",
+      "date": "2026-08-31"
     }
   }
 }
