@@ -111,6 +111,13 @@
       "difficulty": "Medium",
       "language": "python",
       "date": "2026-08-31"
+    },
+    "range-sum-query-immutable": {
+      "id": "303",
+      "title": "Range Sum Query - Immutable",
+      "difficulty": "Easy",
+      "language": "python",
+      "date": "2026-08-31"
     }
   }
 }
