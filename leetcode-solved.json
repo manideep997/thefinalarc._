@@ -104,6 +104,13 @@
       "difficulty": "Medium",
       "language": "python",
       "date": "2026-08-28"
+    },
+    "longest-substring-without-repeating-characters": {
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "language": "python",
+      "date": "2026-08-31"
     }
   }
 }
