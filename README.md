@@ -3,13 +3,14 @@
 This repository is connected to LeetCode. Whenever you solve a problem, a GitHub Action automatically detects it and commits it with the commit message set to the question name and number (e.g. `1. Two Sum`).
 
 <!-- LEETCODE_START -->
-### 📊 My Solved Problems (18)
+### 📊 My Solved Problems (19)
 
 | Problem ID | Title | Difficulty | Language | Date Solved |
 | :---: | :--- | :---: | :---: | :---: |
 | 1 | Two Sum | 🟢 Easy | `python` | 2026-07-02 |
 | 2 | Add Two Numbers | 🟡 Medium | `python` | 2026-07-11 |
 | 3 | Longest Substring Without Repeating Characters | 🟡 Medium | `python` | 2026-08-31 |
+| 11 | Container With Most Water | 🟡 Medium | `java` | 2026-09-02 |
 | 19 | Remove Nth Node From End of List | 🟡 Medium | `python` | 2026-07-22 |
 | 21 | Merge Two Sorted Lists | 🟢 Easy | `python` | 2026-07-06 |
 | 25 | Reverse Nodes in k-Group | 🔴 Hard | `python` | 2026-08-02 |
@@ -26,7 +27,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 3978 | Unique Middle Element | 🟢 Easy | `java` | 2026-07-22 |
 | 3992 | Rearrange String to Avoid Character Pair | 🟢 Easy | `java` | 2026-07-21 |
 
-*Last synced on: Mon, 31 Aug 2026 20:39:23 GMT*
+*Last synced on: Wed, 02 Sep 2026 13:14:34 GMT*
 <!-- LEETCODE_END -->
 
 ## 🚀 Setup Instructions
