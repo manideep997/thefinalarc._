@@ -153,6 +153,13 @@
       "difficulty": "Medium",
       "language": "java",
       "date": "2026-12-01"
+    },
+    "palindrome-number": {
+      "id": "9",
+      "title": "Palindrome Number",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-02"
     }
   }
 }
