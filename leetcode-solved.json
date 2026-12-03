@@ -139,6 +139,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-11-30"
+    },
+    "add-digits": {
+      "id": "258",
+      "title": "Add Digits",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-01"
     }
   }
 }
