@@ -167,6 +167,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-03"
+    },
+    "running-sum-of-1d-array": {
+      "id": "1480",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-03"
     }
   }
 }

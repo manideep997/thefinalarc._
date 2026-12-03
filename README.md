@@ -3,7 +3,7 @@
 This repository is connected to LeetCode. Whenever you solve a problem, a GitHub Action automatically detects it and commits it with the commit message set to the question name and number (e.g. `1. Two Sum`).
 
 <!-- LEETCODE_START -->
-### 📊 My Solved Problems (24)
+### 📊 My Solved Problems (25)
 
 | Problem ID | Title | Difficulty | Language | Date Solved |
 | :---: | :--- | :---: | :---: | :---: |
@@ -29,6 +29,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 876 | Middle of the Linked List | 🟢 Easy | `python` | 2026-07-30 |
 | 1295 | Find Numbers with Even Number of Digits | 🟢 Easy | `python3` | 2026-02-18 |
 | 1342 | Number of Steps to Reduce a Number to Zero | 🟢 Easy | `java` | 2026-12-03 |
+| 1480 | Running Sum of 1d Array | 🟢 Easy | `java` | 2026-12-03 |
 | 3978 | Unique Middle Element | 🟢 Easy | `java` | 2026-07-22 |
 | 3992 | Rearrange String to Avoid Character Pair | 🟢 Easy | `java` | 2026-07-21 |
 
