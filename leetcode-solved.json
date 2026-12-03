@@ -160,6 +160,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-02"
+    },
+    "number-of-steps-to-reduce-a-number-to-zero": {
+      "id": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-03"
     }
   }
 }
