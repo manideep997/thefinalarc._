@@ -146,6 +146,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-01"
+    },
+    "reverse-integer": {
+      "id": "7",
+      "title": "Reverse Integer",
+      "difficulty": "Medium",
+      "language": "java",
+      "date": "2026-12-01"
     }
   }
 }
