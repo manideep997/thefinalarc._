@@ -181,6 +181,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-03"
+    },
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-04"
     }
   }
 }
