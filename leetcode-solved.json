@@ -188,6 +188,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-04"
+    },
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-04"
     }
   }
 }
