@@ -195,6 +195,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-04"
+    },
+    "monotonic-array": {
+      "id": "896",
+      "title": "Monotonic Array",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-08"
     }
   }
 }
