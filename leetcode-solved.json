@@ -209,6 +209,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-08"
+    },
+    "remove-duplicates-from-sorted-array": {
+      "id": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-08"
     }
   }
 }
