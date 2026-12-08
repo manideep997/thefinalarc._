@@ -202,6 +202,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-08"
+    },
+    "check-if-array-is-sorted-and-rotated": {
+      "id": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-08"
     }
   }
 }
