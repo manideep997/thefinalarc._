@@ -223,6 +223,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-09"
+    },
+    "rotate-array": {
+      "id": "189",
+      "title": "Rotate Array",
+      "difficulty": "Medium",
+      "language": "java",
+      "date": "2026-12-09"
     }
   }
 }
