@@ -216,6 +216,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-08"
+    },
+    "move-zeroes": {
+      "id": "283",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-09"
     }
   }
 }
