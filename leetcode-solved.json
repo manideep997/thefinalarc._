@@ -237,6 +237,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-15"
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-15"
     }
   }
 }
