@@ -230,6 +230,13 @@
       "difficulty": "Medium",
       "language": "java",
       "date": "2026-12-09"
+    },
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-15"
     }
   }
 }
