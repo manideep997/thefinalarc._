@@ -251,6 +251,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-16"
+    },
+    "unique-number-of-occurrences": {
+      "id": "1207",
+      "title": "Unique Number of Occurrences",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-17"
     }
   }
 }
