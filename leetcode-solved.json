@@ -258,6 +258,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-17"
+    },
+    "majority-element": {
+      "id": "169",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-24"
     }
   }
 }
