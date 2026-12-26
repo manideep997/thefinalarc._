@@ -265,6 +265,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-24"
+    },
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-26"
     }
   }
 }
