@@ -279,6 +279,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-28"
+    },
+    "happy-number": {
+      "id": "202",
+      "title": "Happy Number",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-28"
     }
   }
 }
