@@ -272,6 +272,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-26"
+    },
+    "intersection-of-two-arrays": {
+      "id": "349",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-28"
     }
   }
 }
