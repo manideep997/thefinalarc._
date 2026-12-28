@@ -286,6 +286,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-28"
+    },
+    "contains-duplicate-ii": {
+      "id": "219",
+      "title": "Contains Duplicate II",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-28"
     }
   }
 }

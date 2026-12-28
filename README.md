@@ -3,7 +3,7 @@
 This repository is connected to LeetCode. Whenever you solve a problem, a GitHub Action automatically detects it and commits it with the commit message set to the question name and number (e.g. `1. Two Sum`).
 
 <!-- LEETCODE_START -->
-### 📊 My Solved Problems (41)
+### 📊 My Solved Problems (42)
 
 | Problem ID | Title | Difficulty | Language | Date Solved |
 | :---: | :--- | :---: | :---: | :---: |
@@ -27,6 +27,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 206 | Reverse Linked List | 🟢 Easy | `python` | 2026-07-13 |
 | 209 | Minimum Size Subarray Sum | 🟡 Medium | `python` | 2026-08-28 |
 | 217 | Contains Duplicate | 🟢 Easy | `java` | 2026-12-16 |
+| 219 | Contains Duplicate II | 🟢 Easy | `java` | 2026-12-28 |
 | 234 | Palindrome Linked List | 🟢 Easy | `python` | 2026-07-18 |
 | 242 | Valid Anagram | 🟢 Easy | `java` | 2026-12-26 |
 | 258 | Add Digits | 🟢 Easy | `java` | 2026-12-01 |
@@ -49,7 +50,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 3978 | Unique Middle Element | 🟢 Easy | `java` | 2026-07-22 |
 | 3992 | Rearrange String to Avoid Character Pair | 🟢 Easy | `java` | 2026-07-21 |
 
-*Last synced on: Mon, 28 Dec 2026 18:04:22 GMT*
+*Last synced on: Mon, 28 Dec 2026 21:53:54 GMT*
 <!-- LEETCODE_END -->
 
 ## 🚀 Setup Instructions
