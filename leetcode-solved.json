@@ -293,6 +293,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-28"
+    },
+    "single-number": {
+      "id": "136",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "language": "java",
+      "date": "2026-12-30"
     }
   }
 }
