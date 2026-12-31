@@ -3,7 +3,7 @@
 This repository is connected to LeetCode. Whenever you solve a problem, a GitHub Action automatically detects it and commits it with the commit message set to the question name and number (e.g. `1. Two Sum`).
 
 <!-- LEETCODE_START -->
-### 📊 My Solved Problems (43)
+### 📊 My Solved Problems (44)
 
 | Problem ID | Title | Difficulty | Language | Date Solved |
 | :---: | :--- | :---: | :---: | :---: |
@@ -42,6 +42,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 643 | Maximum Average Subarray I | 🟢 Easy | `python` | 2026-08-28 |
 | 876 | Middle of the Linked List | 🟢 Easy | `python` | 2026-07-30 |
 | 896 | Monotonic Array | 🟢 Easy | `java` | 2026-12-08 |
+| 912 | Sort an Array | 🟡 Medium | `java` | 2026-12-31 |
 | 1207 | Unique Number of Occurrences | 🟢 Easy | `java` | 2026-12-17 |
 | 1295 | Find Numbers with Even Number of Digits | 🟢 Easy | `python3` | 2026-02-18 |
 | 1342 | Number of Steps to Reduce a Number to Zero | 🟢 Easy | `java` | 2026-12-03 |
@@ -51,7 +52,7 @@ This repository is connected to LeetCode. Whenever you solve a problem, a GitHub
 | 3978 | Unique Middle Element | 🟢 Easy | `java` | 2026-07-22 |
 | 3992 | Rearrange String to Avoid Character Pair | 🟢 Easy | `java` | 2026-07-21 |
 
-*Last synced on: Wed, 30 Dec 2026 20:59:53 GMT*
+*Last synced on: Thu, 31 Dec 2026 19:23:17 GMT*
 <!-- LEETCODE_END -->
 
 ## 🚀 Setup Instructions

@@ -300,6 +300,13 @@
       "difficulty": "Easy",
       "language": "java",
       "date": "2026-12-30"
+    },
+    "sort-an-array": {
+      "id": "912",
+      "title": "Sort an Array",
+      "difficulty": "Medium",
+      "language": "java",
+      "date": "2026-12-31"
     }
   }
 }
